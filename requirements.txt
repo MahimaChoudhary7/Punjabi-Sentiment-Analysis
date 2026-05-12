@@ -1,0 +1,17 @@
+# ============================================
+# FILE: requirements.txt
+# ============================================
+
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+tensorflow
+protobuf
+keras
+tensorboard
+typing-extensions
+
